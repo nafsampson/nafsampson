@@ -10,7 +10,7 @@
 
 I’m Nafees. I build full-stack applications with C# and TypeScript, deploy services on Azure, and develop offline-capable Android apps in Kotlin. I design APIs and data models, secure application access, build background services, and write automated tests. I pay close attention to what happens when requests are retried, messages arrive twice, or a device loses its connection.
 
-## Showcase
+## What I’ve Built
 
 <table>
   <tr>
@@ -27,7 +27,7 @@ I’m Nafees. I build full-stack applications with C# and TypeScript, deploy ser
   </tr>
 </table>
 
-## Projects
+## How I Built It
 
 ### [Inflame](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem) · Customer Website & Staff Platform
 Co-developed a live platform for a braai and fireplace business, connecting a public catalogue and a staff portal through a shared ASP.NET Core API. Built a quote-request workflow that captures sales leads, notifies staff by email, and supports follow-up through conversion. [Visit the live website](https://inflame.co.za)
