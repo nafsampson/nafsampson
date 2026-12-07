@@ -39,7 +39,7 @@ Built a React and ASP.NET Core dashboard for monitoring sensor telemetry, tracin
 Built an Azure-hosted storefront that uses Azure Functions and Queue Storage to process orders asynchronously. Defined the infrastructure in Bicep and configured GitHub Actions for build, test, and deployment workflows.
 
 ### [FormUp](https://github.com/nafsampson/Coaching-and-Match-Analysis-Android-App) · Football Coaching & Match Analysis
-Built a Kotlin Android app for squad management, tactical lineups, attendance, and match analysis. Used Room and WorkManager to support offline use and synchronisation.
+Co-developed a Kotlin Android app for squad management, tactical lineups, attendance, and match analysis. Used Room and WorkManager to support offline use and synchronisation.
 
 ### [HustleHub+](https://github.com/nafsampson/Freelancing-Marketplace) · Freelance Services Marketplace
-Built a React, Express, and MongoDB marketplace that takes a booking from service discovery through acceptance and completion. Freelancers can manage listings, respond to requests, and track income from completed work.
+Co-developed a React, Express, and MongoDB marketplace that takes a booking from service discovery through acceptance and completion. Freelancers can manage listings, respond to requests, and track income from completed work.
