@@ -3,6 +3,20 @@
 <p align="center"><strong>Software Developer · Full-Stack, Cloud &amp; Android</strong></p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Java-B07219?style=flat-square" alt="Java">
+  <br>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square" alt="CSS">
+  <img src="https://img.shields.io/badge/T--SQL-A4262C?style=flat-square" alt="T-SQL">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square" alt="Bicep">
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/nafees-sampson-27350a3b4">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Nafees on LinkedIn">
   </a>
