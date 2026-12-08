@@ -22,13 +22,15 @@
   </a>
 </p>
 
+## About Me
+
 I’m Nafees, a software developer focused on building maintainable web, cloud, and Android applications. When I build a feature, I start by defining where the business rules belong, what the API should expose, and how to organise the data so the next developer can follow the logic. I’m comfortable explaining those choices, taking feedback, and simplifying a design when there’s a clearer way to meet the requirements.
 
 I’ve built web applications and APIs with C#, TypeScript, and JavaScript, using HTML and CSS for web interfaces. I’ve worked with relational and NoSQL databases, written T-SQL, and developed Android apps in Kotlin. I build with reliability in mind and consider how each feature behaves when requests are retried, queue messages arrive twice, or a user’s connection drops mid-task. I’ve used database transactions to keep related changes consistent and built offline workflows that sync when the connection returns.
 
-I treat security as part of application design by protecting user accounts, enforcing access rules on the server, and encrypting sensitive data. I’ve used ASP.NET Core Identity for account management, two-factor authentication and rate limiting to protect sign-in, and secure cookies to protect user sessions. On Azure, I use managed identities for service access and Key Vault for application secrets.
+I treat security as part of application design by protecting user accounts, enforcing access rules on the server, and encrypting sensitive data. I’ve used ASP.NET Core Identity for account management, two-factor authentication and rate limiting to protect sign-in, and secure cookies to protect user sessions. When working with Azure, I’ve set up identity-based access for services and stored application secrets in Key Vault.
 
-I use unit and integration tests to verify business rules and how components interact, browser tests to check complete user workflows, and load tests to measure performance under increased traffic. I define Azure infrastructure with Bicep, script operational tasks in PowerShell, and automate builds and deployments with GitHub Actions. Once an application is running, I use Application Insights to monitor requests, errors, and background jobs.
+I use unit and integration tests to verify business rules and how components interact, browser tests to check complete user workflows, and load tests to measure performance under increased traffic. Alongside functional and performance testing, I run OWASP ZAP scans to look for potential security issues. I define Azure infrastructure with Bicep, script operational tasks in PowerShell, and use GitHub Actions for CI/CD pipelines that build, test, and deploy applications. Once an application is running, I use Application Insights to monitor requests, errors, and background jobs.
 
 ## What I’ve Built
 
