@@ -24,7 +24,7 @@
 
 ## About Me
 
-I’m Nafees, a software developer focused on building maintainable web, cloud, and Android applications. When I build a feature, I start by defining where the business rules belong, what the API should expose, and how to organise the data so the next developer can follow the logic. I’m comfortable explaining those choices, taking feedback, and simplifying a design when there’s a clearer way to meet the requirements.
+I’m Nafees, a software developer focused on building maintainable web, cloud, and Android applications. When I build a feature, I start by defining where the business rules belong, what the API should expose, and how to organise the data so the next developer can follow the logic.
 
 I’ve built web applications and APIs with C#, TypeScript, and JavaScript, using HTML and CSS for web interfaces. I’ve worked with relational and NoSQL databases, written T-SQL, and developed Android apps in Kotlin. I build with reliability in mind and consider how each feature behaves when requests are retried, queue messages arrive twice, or a user’s connection drops mid-task. I’ve used database transactions to keep related changes consistent and built offline workflows that sync when the connection returns.
 
@@ -55,7 +55,7 @@ I use unit and integration tests to verify business rules and how components int
 
 *(Customer Website & Staff Portal)*
 
-Co-developed a live platform for a braai and fireplace business, connecting a public catalogue and a staff portal through a shared ASP.NET Core API. Built a quote-request workflow that captures sales leads, notifies staff by email, and supports follow-up through conversion. [Visit the live website](https://inflame.co.za)
+Co-developed a live platform for a braai and fireplace business, connecting a public catalogue and a staff portal through a shared ASP.NET Core API. [Visit the live website](https://inflame.co.za)
 
 ### [Smart X](https://github.com/nafsampson/Real-Time-IoT-Mesh-Monitoring-and-Control-Dashboard) · Real-Time IoT Mesh Monitoring & Control
 
