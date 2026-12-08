@@ -35,17 +35,17 @@ I use unit and integration tests to verify business rules and how components int
 
 ## How I Built It
 
-### [Inflame](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem) · Customer Website & Staff Platform
+### [Inflame](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem) · Braai-and-Fireplace-Enterprise-Ecosystem (Customer Website & Staff Portal)
 Co-developed a live platform for a braai and fireplace business, connecting a public catalogue and a staff portal through a shared ASP.NET Core API. Built a quote-request workflow that captures sales leads, notifies staff by email, and supports follow-up through conversion. [Visit the live website](https://inflame.co.za)
 
 ### [Smart X](https://github.com/nafsampson/Real-Time-IoT-Mesh-Monitoring-and-Control-Dashboard) · Real-Time IoT Mesh Monitoring & Control
 Built a React and ASP.NET Core dashboard for monitoring sensor telemetry, tracing mesh routes, and issuing commands to simulated devices. In an accelerated load test, the system successfully saved **all 345,600 readings from 20 simulated sensors, with zero failures**.
 
-### [CloudStore](https://github.com/nafsampson/Azure-Cloud-Application) · Azure Cloud Application
+### [CloudStore](https://github.com/nafsampson/Azure-Cloud-Application) · Azure Cloud Application (Online Store & Admin Tools)
 Built an Azure-hosted storefront that uses Azure Functions and Queue Storage to process orders asynchronously. Defined the infrastructure in Bicep and configured GitHub Actions for build, test, and deployment workflows.
 
-### [FormUp](https://github.com/nafsampson/Coaching-and-Match-Analysis-Android-App) · Football Coaching & Match Analysis
+### [FormUp](https://github.com/nafsampson/Coaching-and-Match-Analysis-Android-App) · Football Coaching & Match Analysis (Android App)
 Co-developed a Kotlin Android app for squad management, tactical lineups, attendance, and match analysis. Used Room and WorkManager to support offline use and synchronisation.
 
-### [HustleHub+](https://github.com/nafsampson/Freelancing-Marketplace) · Freelance Services Marketplace
+### [HustleHub+](https://github.com/nafsampson/Freelancing-Marketplace) · Freelance Services Marketplace (Client, Freelancer & Admin Dashboards) 
 Co-developed a React, Express, and MongoDB marketplace that takes a booking from service discovery through acceptance and completion. Freelancers can manage listings, respond to requests, and track income from completed work.
